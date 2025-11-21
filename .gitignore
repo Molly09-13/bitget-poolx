@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+poolx_seen.json
+playwright-report/
